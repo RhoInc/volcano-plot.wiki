@@ -7,7 +7,9 @@ npm run build-server
 
 Browser:
 http://localhost:8888/client/upload.html (upload file and config, rest of fields arbitrary)
-There's an id 1 preloaded in the db, so the first upload should create id 2. API calls:
+There's an id 1 preloaded in the db, so the first upload should create id 2. 
+
+API calls:
 http://localhost:8888/api/datasets/2 (metadata you uploaded)
 http://localhost:8888/api/datasets/2/data.json (your uploaded file converted to json)
 
